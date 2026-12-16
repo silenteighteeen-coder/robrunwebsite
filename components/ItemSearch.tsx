@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { resolveEffectivePurchase } from "@/lib/calc";
-import type { Item } from "@/lib/types";
+import type { Item, Rarity } from "@/lib/types";
 import { ItemTile } from "./ItemTile";
 import { RarityBadge } from "./RarityBadge";
 import { formatDirtyCash } from "./rarityStyles";
@@ -20,6 +20,55 @@ const CATEGORIES = [
   "PoliceItems",
 ] as const;
 
+const RARITIES: readonly Rarity[] = [
+  "Common",
+  "Uncommon",
+  "Epic",
+  "Legendary",
+  "Exotic",
+];
+
+const RARITY_PILL_STYLES: Record<
+  Rarity,
+  { unchecked: string; checked: string; checkbox: string }
+> = {
+  Common: {
+    unchecked:
+      "border-zinc-800 bg-zinc-950 text-zinc-400 hover:border-zinc-700 hover:text-zinc-200",
+    checked:
+      "border-zinc-400 bg-zinc-800/70 text-zinc-100 shadow-[0_0_16px_-4px_rgba(161,161,170,0.45)]",
+    checkbox: "accent-zinc-400",
+  },
+  Uncommon: {
+    unchecked:
+      "border-zinc-800 bg-zinc-950 text-emerald-400/80 hover:border-emerald-800/80 hover:text-emerald-300",
+    checked:
+      "border-emerald-500 bg-emerald-950/40 text-emerald-200 shadow-[0_0_16px_-4px_rgba(16,185,129,0.45)]",
+    checkbox: "accent-emerald-500",
+  },
+  Epic: {
+    unchecked:
+      "border-zinc-800 bg-zinc-950 text-purple-400/80 hover:border-purple-800/80 hover:text-purple-300",
+    checked:
+      "border-purple-500 bg-purple-950/40 text-purple-200 shadow-[0_0_16px_-4px_rgba(168,85,247,0.45)]",
+    checkbox: "accent-purple-500",
+  },
+  Legendary: {
+    unchecked:
+      "border-zinc-800 bg-zinc-950 text-amber-400/80 hover:border-amber-800/80 hover:text-amber-300",
+    checked:
+      "border-amber-500 bg-amber-950/40 text-amber-200 shadow-[0_0_16px_-4px_rgba(245,158,11,0.45)]",
+    checkbox: "accent-amber-500",
+  },
+  Exotic: {
+    unchecked:
+      "border-zinc-800 bg-zinc-950 text-red-400/80 hover:border-red-800/80 hover:text-red-300",
+    checked:
+      "border-red-500 bg-red-950/40 text-red-200 shadow-[0_0_16px_-4px_rgba(239,68,68,0.45)]",
+    checkbox: "accent-red-500",
+  },
+};
+
 interface ItemSearchProps {
   items: Item[];
   itemMap: Map<string, Item>;
@@ -35,14 +84,25 @@ export function ItemSearch({
 }: ItemSearchProps) {
   const [query, setQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
+  const [selectedRarities, setSelectedRarities] = useState<Rarity[]>([]);
 
   const targetSet = useMemo(() => new Set(targetIds), [targetIds]);
+  const selectedRaritySet = useMemo(
+    () => new Set(selectedRarities.map((r) => r.toLowerCase())),
+    [selectedRarities],
+  );
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return items.filter((item) => {
       if (selectedCategory !== "All" && item.category !== selectedCategory) {
         return false;
+      }
+      if (selectedRaritySet.size > 0) {
+        const itemRarity = String(item.rarity ?? "").trim().toLowerCase();
+        if (!selectedRaritySet.has(itemRarity)) {
+          return false;
+        }
       }
       if (!q) return true;
       return (
@@ -52,7 +112,21 @@ export function ItemSearch({
         `${item.rarity} ${item.name}`.toLowerCase().includes(q)
       );
     });
-  }, [items, query, selectedCategory]);
+  }, [items, query, selectedCategory, selectedRaritySet]);
+
+  function handleToggleRarity(rarity: Rarity) {
+    setSelectedRarities((prev) =>
+      prev.includes(rarity)
+        ? prev.filter((r) => r !== rarity)
+        : [...prev, rarity],
+    );
+  }
+
+  function handleClearAllFilters() {
+    setQuery("");
+    setSelectedCategory("All");
+    setSelectedRarities([]);
+  }
 
   function handleKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
     if (e.key === "Enter" && filtered.length > 0) {
@@ -103,10 +177,60 @@ export function ItemSearch({
           })}
         </div>
 
+        <div
+          role="group"
+          aria-label="Filter by rarity"
+          className="flex flex-wrap items-center gap-2"
+        >
+          {RARITIES.map((rarity) => {
+            const checked = selectedRarities.includes(rarity);
+            const pillStyle = RARITY_PILL_STYLES[rarity];
+            return (
+              <label
+                key={rarity}
+                className={`inline-flex cursor-pointer items-center gap-2 rounded-full border px-3 py-1.5 text-xs font-medium transition-all focus-within:ring-2 focus-within:ring-red-500/70 ${
+                  checked ? pillStyle.checked : pillStyle.unchecked
+                }`}
+              >
+                <input
+                  type="checkbox"
+                  checked={checked}
+                  onChange={() => handleToggleRarity(rarity)}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter") {
+                      e.preventDefault();
+                      handleToggleRarity(rarity);
+                    }
+                  }}
+                  className={`h-3.5 w-3.5 cursor-pointer rounded border-zinc-600 bg-zinc-900 ${pillStyle.checkbox}`}
+                />
+                <span>{rarity}</span>
+              </label>
+            );
+          })}
+
+          {selectedRarities.length > 0 && (
+            <button
+              type="button"
+              onClick={() => setSelectedRarities([])}
+              className="ml-1 text-xs font-medium text-zinc-400 underline underline-offset-2 transition-colors hover:text-zinc-100"
+            >
+              Clear
+            </button>
+          )}
+        </div>
+
         <div className="slim-scrollbar h-[480px] overflow-y-auto rounded-lg border border-zinc-800 bg-zinc-950/80 p-2">
           {filtered.length === 0 ? (
-            <div className="flex h-full items-center justify-center p-6 text-center text-sm text-zinc-400">
-              No items match &ldquo;{query}&rdquo;.
+            <div className="flex h-full flex-col items-center justify-center gap-3 p-6 text-center text-sm text-zinc-400">
+              <p>No items match these filters</p>
+              <button
+                type="button"
+                onClick={handleClearAllFilters}
+                className="rounded-lg border border-zinc-700 bg-zinc-900 px-3.5 py-1.5 text-xs font-medium text-zinc-200 transition-colors hover:border-red-500/60 hover:text-white"
+              >
+                Clear filters
+              </button>
             </div>
           ) : (
             <div className="flex flex-col gap-1.5">
