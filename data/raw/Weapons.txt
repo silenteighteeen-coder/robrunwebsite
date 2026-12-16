@@ -1,0 +1,250 @@
+Uncommon DP-9 Mk1
+Uncommon DP-9 Mk1
+No cost
+
+Uncommon DP-9 Mk2
+Uncommon DP-9 Mk2
+$25,000, after DP-9 Mk1
+
+Epic LBR-44 Mk1
+Epic LBR-44 Mk1
+$100,000, after DP-9 Mk1, level 2 district
+
+Epic LBR-44 Mk2
+Epic LBR-44 Mk2
+$200,000, after LBR-44 Mk1, level 2 district
+
+Legendary Vulture 50 Mk1
+Legendary Vulture 50 Mk1
+$300,000, after LBR-44 Mk1, level 3 district
+
+Legendary Vulture 50 Mk2
+Legendary Vulture 50 Mk2
+$600,000, after Vulture 50 Mk1, level 3 district
+
+Uncommon Harris 500 Mk1
+Uncommon Harris 500 Mk1
+$15,000
+
+Uncommon Harris 500 Mk2
+Uncommon Harris 500 Mk2
+$30,000, after Harris 500 Mk1
+
+Uncommon Harris 500 Mk3
+Uncommon Harris 500 Mk3
+$60,000, after Harris 500 Mk2, level 2 district
+
+Epic ORDR-12 Mk1
+Epic ORDR-12 Mk1
+$160,000, after Harris 500 Mk1, level 2 district
+
+Epic ORDR-12 Mk2
+Epic ORDR-12 Mk2
+$320,000, after ORDR-12 Mk1, level 2 district
+
+Epic ORDR-12 Mk3
+Epic ORDR-12 Mk3
+$640,000, after ORDR-12 Mk2, level 3 district
+
+Legendary TAG-12K Mk1
+Legendary TAG-12K Mk1
+$400,000, after ORDR-12 Mk1, level 3 district
+
+Legendary TAG-12K Mk2
+Legendary TAG-12K Mk2
+$800,000, after TAG-12K Mk1, level 3 district
+
+Legendary TAG-12K Mk3
+Legendary TAG-12K Mk3
+$1,600,000, after TAG-12K Mk2, level 3 district
+
+Uncommon MC-10 Mk1
+Uncommon MC-10 Mk1
+$15,000
+
+Uncommon MC-10 Mk2
+Uncommon MC-10 Mk2
+$30,000, after MC-10 Mk1
+
+Uncommon MC-10 Mk3
+Uncommon MC-10 Mk3
+$60,000, after MC-10 Mk2, level 2 district
+
+Epic JP-7 Mk1
+Epic JP-7 Mk1
+$160,000, after MC-10 Mk1, level 2 district
+
+Epic JP-7 Mk2
+Epic JP-7 Mk2
+$320,000, after JP-7 Mk1, level 2 district
+
+Epic JP-7 Mk3
+Epic JP-7 Mk3
+$640,000, after JP-7 Mk2, level 3 district
+
+Legendary AP Scalar Mk1
+Legendary AP Scalar Mk1
+$400,000, after JP-7 Mk1, level 3 district
+
+Legendary AP Scalar Mk2
+Legendary AP Scalar Mk2
+$800,000, after AP Scalar Mk1, level 3 district
+
+Legendary AP Scalar Mk3
+Legendary AP Scalar Mk3
+$1,600,000, after AP Scalar Mk2, level 3 district
+
+Uncommon KL-545 Mk1
+Uncommon KL-545 Mk1
+$25,000
+
+Uncommon KL-545 Mk2
+Uncommon KL-545 Mk2
+$50,000, after KL-545 Mk1
+
+Uncommon KL-545 Mk3
+Uncommon KL-545 Mk3
+$100,000, after KL-545 Mk2, level 2 district
+
+Epic RC 5.56 Mk1
+Epic RC 5.56 Mk1
+$200,000, after KL-545 Mk1, level 2 district
+
+Epic RC 5.56 Mk2
+Epic RC 5.56 Mk2
+$400,000, after RC 5.56 Mk1, level 2 district
+
+Epic RC 5.56 Mk3
+Epic RC 5.56 Mk3
+$800,000, after RC 5.56 Mk2, level 3 district
+
+Legendary SR Reaper Mk1
+Legendary SR Reaper Mk1
+$400,000, after RC 5.56 Mk1, level 3 district
+
+Legendary SR Reaper Mk2
+Legendary SR Reaper Mk2
+$800,000, after SR Reaper Mk1, level 3 district
+
+Legendary SR Reaper Mk3
+Legendary SR Reaper Mk3
+$1,600,000, after SR Reaper Mk2, level 3 district
+
+Uncommon CB45 Mk1
+Uncommon CB45 Mk1
+$15,000, after MC-10 Mk1, 15 years in jail
+
+Uncommon CB45 Mk2
+Uncommon CB45 Mk2
+$30,000, after CB45 Mk1, 25 years in jail
+
+Uncommon CB45 Mk3
+Uncommon CB45 Mk3
+$60,000, after CB45 Mk2, level 2 district, 35 years in jail
+
+Epic STAR-H Mk1
+Epic STAR-H Mk1
+$100,000, after KL-545 Mk1, level 2 district, 180 years in jail
+
+Epic STAR-H Mk2
+Epic STAR-H Mk2
+$200,000, after STAR-H Mk1, level 2 district, 190 years in jail
+
+Epic STAR-H Mk3
+Epic STAR-H Mk3
+$400,000, after STAR-H Mk2, level 3 district, 200 years in jail
+
+Legendary DRM-14 Mk1
+Legendary DRM-14 Mk1
+$200,000, after RC 5.56 Mk1, level 3 district, 950 years in jail
+
+Legendary DRM-14 Mk2
+Legendary DRM-14 Mk2
+$400,000, after DRM-14 Mk1, level 3 district, 975 years in jail
+
+Legendary DRM-14 Mk3
+Legendary DRM-14 Mk3
+$800,000, after DRM-14 Mk2, level 3 district, 1,000 years in jail
+
+Unlocks that need jail time
+The game's Authority screen counts your total jail time, not Notoriety. Jail time unlocks chat at 3 years (owning a plot or settlement also unlocks it) and these Shipments:
+
+AFAK
+AFAK
+5 years of jail time, Uncommon
+
+CB45 Mk1
+CB45 Mk1
+15 years of jail time, Uncommon
+
+CB45 Mk2
+CB45 Mk2
+25 years of jail time, Uncommon
+
+Small Security Cabinet
+Small Security Cabinet
+30 years of jail time, Uncommon
+
+CB45 Mk3
+CB45 Mk3
+35 years of jail time, Uncommon
+
+Police Radio
+Police Radio
+60 years of jail time, Epic
+
+Racing Rotor
+Racing Rotor
+75 years of jail time, Epic
+
+Alarm System
+Alarm System
+105 years of jail time, Uncommon
+
+Medium Security Cabinet
+Medium Security Cabinet
+140 years of jail time, Epic
+
+STAR-H Mk1
+STAR-H Mk1
+180 years of jail time, Epic
+
+STAR-H Mk2
+STAR-H Mk2
+190 years of jail time, Epic
+
+STAR-H Mk3
+STAR-H Mk3
+200 years of jail time, Epic
+
+Steel Plate
+Steel Plate
+225 years of jail time, Legendary
+
+Police Radio (car upgrade)
+Police Radio (car upgrade)
+275 years of jail time, Legendary
+
+Laboratory Scales
+Laboratory Scales
+335 years of jail time, Uncommon
+
+Cargo Sheet
+Cargo Sheet
+410 years of jail time, Epic
+
+Large Security Cabinet
+Large Security Cabinet
+500 years of jail time, Legendary
+
+DRM-14 Mk1
+DRM-14 Mk1
+950 years of jail time, Legendary
+
+DRM-14 Mk2
+DRM-14 Mk2
+975 years of jail time, Legendary
+
+DRM-14 Mk3
+DRM-14 Mk3
+1,000 years of jail time, Legendary

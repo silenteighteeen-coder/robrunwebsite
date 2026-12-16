@@ -1,0 +1,6 @@
+Item	Needs	Base price
+AFAK	Shipments	$500
+Painkillers	Shipments	$500
+Injector	Shipments, level 2 district	$2,000
+Painkillers	Shipments, level 2 district	$1,600
+Injector	Shipments, level 3 district	$6,000

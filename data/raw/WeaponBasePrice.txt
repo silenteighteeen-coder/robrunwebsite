@@ -1,0 +1,16 @@
+Item	Needs	Base price
+CB45 Mk1	Shipments	$3,780
+DP-9 Mk1	Shipments	$300
+Harris 500 Mk1	Shipments	$3,500
+KL-545 Mk1	Shipments	$6,000
+MC-10 Mk1	Shipments	$3,500
+JP-7 Mk1	Shipments, level 2 district	$29,000
+LBR-44 Mk1	Shipments, level 2 district	$20,000
+ORDR-12 Mk1	Shipments, level 2 district	$28,000
+RC 5.56 Mk1	Shipments, level 2 district	$32,000
+STAR-H Mk1	Shipments, level 2 district	$27,500
+AP Scalar Mk1	Shipments, level 3 district	$115,000
+DRM-14 Mk1	Shipments, level 3 district	$103,500
+SR Reaper Mk1	Shipments, level 3 district	$120,000
+TAG-12K Mk1	Shipments, level 3 district	$110,000
+Vulture 50 Mk1	Shipments, level 3 district	$50,000

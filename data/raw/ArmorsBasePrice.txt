@@ -1,0 +1,14 @@
+Item	Needs	Base price
+Light Body Armor	Shipments	$4,000
+Medium Body Armor	Shipments	$15,000
+Sports Bag	Shipments	$5,000
+Steel Plate	Shipments	$1,000
+Versatile Pouch	Shipments	$250
+Versatile Pouch	Shipments	$1,200
+Assault Body Armor	Shipments, level 2 district	$70,000
+Sports Bag	Shipments, level 2 district	$15,000
+Versatile Pouch	Shipments, level 2 district	$2,700
+Heavy Body Armor	Shipments, level 3 district	$140,000
+Sports Bag	Shipments, level 3 district	$40,000
+Steel Plate	Shipments, level 3 district	$5,000
+Versatile Pouch	Shipments, level 3 district	$12,000

@@ -1,0 +1,13 @@
+Item	Needs	Base price
+Action Camera	Shipments	$15,000
+Lockpick	Shipments	$99
+Action Camera	Shipments, level 2 district	$30,000
+Bolt Cutter	Level 2 district	$3,000
+Cargo Sheet	Shipments, level 2 district	$30,000
+Code Tablet	Shipments, level 2 district	$20,000
+Master Key	Shipments, level 2 district	$55,000
+Mini Drill	Shipments, level 2 district	$18,000
+USB Hacking Tool	Shipments, level 2 district	$50,000
+Action Camera	Shipments, level 3 district	$50,000
+Bolt Cutter	Level 3 district	$20,000
+Deposit Box Keys	Shipments, level 3 district	$100,000

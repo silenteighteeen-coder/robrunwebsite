@@ -1,0 +1,3 @@
+Item	Needs	Base price
+Flash Grenade	Shipments	$4,000
+Frag Grenade	Shipments, level 2 district	$14,960

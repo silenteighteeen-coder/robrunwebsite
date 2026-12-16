@@ -1,0 +1,9 @@
+Item	Needs	Base price
+Fukurou Tensa	Shipments	$200,000
+Longhorn Van	Shipments	$180,000
+Longhorn Titan	Shipments, level 2 district	$900,000
+Royal E	Shipments, level 2 district	$1,000,000
+Buletti Soltempra	Shipments, level 3 district	$10,000,000
+Longhorn Wild	Shipments, level 3 district	$4,500,000
+Romanov R8	Shipments, level 3 district	$10,000,000
+Royal J	Shipments, level 3 district	$4,000,000

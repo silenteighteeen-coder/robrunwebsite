@@ -1,0 +1,283 @@
+Uncommon Land Plot Title
+Uncommon Land Plot Title
+$50,000
+
+Epic Land Plot Title
+Epic Land Plot Title
+$200,000, after uncommon Land Plot Title
+
+Legendary Land Plot Title
+Legendary Land Plot Title
+$1,000,000, after epic Land Plot Title, level 2 district
+
+Uncommon Settlement Title
+Uncommon Settlement Title
+$100,000
+
+Epic Settlement Title
+Epic Settlement Title
+$500,000, after uncommon Settlement Title
+
+Legendary Settlement Title
+Legendary Settlement Title
+$2,000,000, after epic Settlement Title, level 2 district
+
+Uncommon Trailer
+Uncommon Trailer
+No cost
+
+Epic Small House
+Epic Small House
+$200,000, after Trailer, level 2 district
+
+Uncommon Mesh Fence
+Uncommon Mesh Fence
+$25,000
+
+Epic Metal Fence
+Epic Metal Fence
+$100,000, after Mesh Fence, level 2 district
+
+Legendary Concrete Fence
+Legendary Concrete Fence
+$200,000, after Metal Fence, level 3 district
+
+Uncommon Electronic Fuse
+Uncommon Electronic Fuse
+$10,000
+
+Epic Electronic Fuse
+Epic Electronic Fuse
+$150,000, after uncommon Electronic Fuse, level 2 district
+
+Legendary Electronic Fuse
+Legendary Electronic Fuse
+$500,000, after epic Electronic Fuse, level 3 district
+
+Legendary Alarm System
+Legendary Alarm System
+$50,000, after epic Alarm System, level 2 district
+
+Uncommon Alarm System
+Uncommon Alarm System
+$15,000, after uncommon Electronic Fuse, 105 years in jail
+
+Epic Alarm System
+Epic Alarm System
+$25,000, after uncommon Electronic Fuse, level 2 district
+
+Uncommon Banknote Counter
+Uncommon Banknote Counter
+$10,000
+
+Epic Banknote Counter
+Epic Banknote Counter
+$50,000, after uncommon Banknote Counter, level 2 district
+
+Legendary Banknote Counter
+Legendary Banknote Counter
+$150,000, after epic Banknote Counter, level 3 district
+
+Uncommon Additional Collection
+Uncommon Additional Collection
+$25,000, after Collection Table
+
+Epic Special Collection
+Epic Special Collection
+$50,000, after Additional Collection, level 2 district
+
+Legendary Unique Collection
+Legendary Unique Collection
+$100,000, after Special Collection, level 3 district
+
+Uncommon Cargo Workbench
+Uncommon Cargo Workbench
+$5,000
+
+Legendary Bench Vise
+Legendary Bench Vise
+$100,000, after Cargo Saw, level 3 district
+
+Uncommon Locksmith Tools
+Uncommon Locksmith Tools
+$20,000, after Cargo Workbench
+
+Epic Cargo Saw
+Epic Cargo Saw
+$45,000, after Locksmith Tools, level 2 district
+
+Uncommon Contraband Workbench
+Uncommon Contraband Workbench
+$20,000
+
+Epic Tool Box
+Epic Tool Box
+$150,000, after Contraband Workbench, level 2 district
+
+Legendary Tool Box
+Legendary Tool Box
+$300,000, after epic Tool Box, level 3 district
+
+Uncommon Label Printer
+Uncommon Label Printer
+$15,000, after Contraband Workbench
+
+Legendary Label Printer
+Legendary Label Printer
+$75,000, after uncommon Label Printer, level 3 district
+
+Uncommon First Aid Cabinet
+Uncommon First Aid Cabinet
+$5,000
+
+Common Small Nightstand
+Common Small Nightstand
+$15,000
+
+Uncommon Small Safe
+Uncommon Small Safe
+$50,000, after Small Nightstand
+
+Epic Medium Safe
+Epic Medium Safe
+$100,000, after Small Safe, level 2 district
+
+Legendary Large Safe
+Legendary Large Safe
+$150,000, after Medium Safe, level 3 district
+
+Uncommon Medium Nightstand
+Uncommon Medium Nightstand
+$30,000, after Small Nightstand, level 2 district
+
+Epic Large Nightstand
+Epic Large Nightstand
+$50,000, after Medium Nightstand, level 3 district
+
+Common Small Rack
+Common Small Rack
+$12,000
+
+Uncommon Medium Rack
+Uncommon Medium Rack
+$25,000, after Small Rack, level 2 district
+
+Epic Large Rack
+Epic Large Rack
+$45,000, after Medium Rack, level 3 district
+
+Uncommon Small Security Cabinet
+Uncommon Small Security Cabinet
+$40,000, after Small Rack, 30 years in jail
+
+Epic Medium Security Cabinet
+Epic Medium Security Cabinet
+$90,000, after Small Security Cabinet, level 2 district, 140 years in jail
+
+Legendary Large Security Cabinet
+Legendary Large Security Cabinet
+$130,000, after Medium Security Cabinet, level 3 district, 500 years in jail
+
+Uncommon Car Lift
+Uncommon Car Lift
+$5,000
+
+Uncommon Car Garage
+Uncommon Car Garage
+$10,000, after Car Lift
+
+Epic Large Car Garage
+Epic Large Car Garage
+$40,000, after Car Garage, level 2 district
+
+Legendary Helipad
+Legendary Helipad
+$200,000, after Large Car Garage, level 2 district
+
+Epic Workshop
+Epic Workshop
+$125,000, after Car Lift
+
+Epic Warehouse
+Epic Warehouse
+$130,000, after Workshop
+
+Epic Grow Room
+Epic Grow Room
+$150,000
+
+Uncommon Grow Table
+Uncommon Grow Table
+$30,000, after Grow Room
+
+Uncommon Fan
+Uncommon Fan
+$100,000, after Grow Table
+
+Epic Water Pump
+Epic Water Pump
+$200,000, after Fan, level 2 district
+
+Legendary UV Lamp
+Legendary UV Lamp
+$500,000, after Water Pump, level 3 district
+
+Epic Chemical Laboratory
+Epic Chemical Laboratory
+$160,000
+
+Uncommon Lab Table
+Uncommon Lab Table
+$10,000, after Chemical Laboratory
+
+Uncommon Laboratory Scales
+Uncommon Laboratory Scales
+$15,000, after Lab Table, level 2 district, 335 years in jail
+
+Uncommon Chemical Reactor
+Uncommon Chemical Reactor
+$20,000, after Chemical Laboratory
+
+Epic Chemical Reactor
+Epic Chemical Reactor
+$150,000, after uncommon Chemical Reactor, level 2 district
+
+Legendary Chemical Reactor
+Legendary Chemical Reactor
+$350,000, after epic Chemical Reactor, level 3 district
+
+Uncommon Industrial Engine
+Uncommon Industrial Engine
+$10,000, after uncommon Chemical Reactor
+
+Epic Industrial Thermometer
+Epic Industrial Thermometer
+$50,000, after Industrial Engine, level 2 district
+
+Legendary Chemical Converter
+Legendary Chemical Converter
+$150,000, after Industrial Thermometer, level 3 district
+
+Uncommon Industrial Freezer
+Uncommon Industrial Freezer
+$15,000, after uncommon Chemical Reactor
+
+Epic Industrial Freezer
+Epic Industrial Freezer
+$30,000, after uncommon Industrial Freezer, level 2 district
+
+Legendary Industrial Freezer
+Legendary Industrial Freezer
+$100,000, after epic Industrial Freezer, level 3 district
+
+Epic Improved Evaporator
+Epic Improved Evaporator
+$40,000, after uncommon Industrial Freezer, level 2 district
+
+Legendary Quality Refrigerant
+Legendary Quality Refrigerant
+$100,000, after Improved Evaporator, level 3 district
+
+Uncommon Collection Table
+Uncommon Collection Table
+$5,000

@@ -1,0 +1,5 @@
+Item	Needs	Base price
+Sergeant's Badge	Shipments	$8,000
+Lieutenant's Badge	Shipments, level 2 district	$40,000
+Police Radio	Shipments, level 2 district	$10,000
+Captain's Badge	Shipments, level 3 district	$100,000

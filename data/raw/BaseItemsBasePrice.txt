@@ -1,0 +1,72 @@
+Item	Needs	Base price
+Additional Collection	Shipments	$34,000
+Alarm System	Shipments	$30,000
+Banknote Counter	Shipments	$30,000
+Car Garage	Shipments	$25,000
+Car Lift	Shipments	$10,000
+Cargo Workbench	Shipments	$15,000
+Chemical Laboratory	Shipments	$110,000
+Chemical Reactor	Shipments	$40,000
+Collection Table	Shipments	$15,000
+Contraband Workbench	Shipments	$20,000
+Electronic Fuse	Shipments	$20,000
+Fan	Shipments	$25,000
+First Aid Cabinet	Shipments	$15,000
+Grow Room	Shipments	$100,000
+Grow Table	Shipments	$40,000
+Industrial Engine	Shipments	$20,000
+Industrial Freezer	Shipments	$20,000
+Lab Table	Shipments	$15,000
+Label Printer	Shipments	$30,000
+Land Plot Title	Shipments	$100,000
+Land Plot Title	Shipments	$800,000
+Locksmith Tools	Shipments	$15,000
+Mesh Fence	Shipments	$15,000
+Settlement Title	Shipments	$200,000
+Settlement Title	Shipments	$2,000,000
+Small Nightstand	Shipments	$4,000
+Small Rack	Shipments	$3,500
+Small Safe	Shipments	$32,000
+Small Security Cabinet	Shipments	$30,300
+Trailer	Shipments	$10,000
+Warehouse	Shipments	$100,000
+Workshop	Shipments	$75,000
+Alarm System	Shipments, level 2 district	$200,000
+Alarm System	Shipments, level 2 district	$60,000
+Banknote Counter	Shipments, level 2 district	$65,000
+Cargo Saw	Shipments, level 2 district	$41,000
+Chemical Reactor	Shipments, level 2 district	$300,000
+Electronic Fuse	Shipments, level 2 district	$100,000
+Helipad	Shipments, level 2 district	$500,000
+Improved Evaporator	Shipments, level 2 district	$100,000
+Industrial Freezer	Shipments, level 2 district	$90,000
+Industrial Thermometer	Shipments, level 2 district	$120,000
+Laboratory Scales	Shipments, level 2 district	$15,000
+Land Plot Title	Shipments, level 2 district	$2,000,000
+Large Car Garage	Shipments, level 2 district	$70,000
+Medium Nightstand	Shipments, level 2 district	$29,200
+Medium Rack	Shipments, level 2 district	$26,500
+Medium Safe	Shipments, level 2 district	$68,000
+Medium Security Cabinet	Shipments, level 2 district	$70,000
+Metal Fence	Shipments, level 2 district	$50,000
+Settlement Title	Shipments, level 2 district	$6,000,000
+Small House	Shipments, level 2 district	$600,000
+Special Collection	Shipments, level 2 district	$100,000
+Tool Box	Shipments, level 2 district	$200,000
+Water Pump	Shipments, level 2 district	$70,000
+Banknote Counter	Shipments, level 3 district	$150,000
+Bench Vise	Shipments, level 3 district	$250,000
+Chemical Converter	Shipments, level 3 district	$300,000
+Chemical Reactor	Shipments, level 3 district	$700,000
+Concrete Fence	Shipments, level 3 district	$500,000
+Electronic Fuse	Shipments, level 3 district	$250,000
+Industrial Freezer	Shipments, level 3 district	$250,000
+Label Printer	Shipments, level 3 district	$150,000
+Large Nightstand	Shipments, level 3 district	$45,400
+Large Rack	Shipments, level 3 district	$46,500
+Large Safe	Shipments, level 3 district	$127,000
+Large Security Cabinet	Shipments, level 3 district	$132,000
+Quality Refrigerant	Shipments, level 3 district	$250,000
+Tool Box	Shipments, level 3 district	$400,000
+Unique Collection	Shipments, level 3 district	$250,000
+UV Lamp	Shipments, level 3 district	$250,000

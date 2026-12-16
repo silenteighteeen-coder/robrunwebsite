@@ -1,0 +1,17 @@
+Item	Needs	Base price
+ECU	Shipments	$14,000
+Trunk Bags	Shipments	$1,200
+Cargo Rack	Shipments, level 2 district	$86,500
+Improved ECU	Shipments, level 2 district	$75,000
+Intercooler	Shipments, level 2 district	$72,000
+Large Trunk Bags	Shipments, level 2 district	$70,500
+Racing Rotor	Shipments, level 2 district	$61,500
+Steering Rack	Shipments, level 2 district	$68,000
+Turbo Kit	Shipments, level 2 district	$79,500
+High-performance ECU	Shipments, level 3 district	$330,000
+Improved Intercooler	Shipments, level 3 district	$270,000
+Improved Turbo Kit	Shipments, level 3 district	$238,000
+Police Radio	Shipments, level 3 district	$300,000
+Reinforced Cargo Rack	Shipments, level 3 district	$350,000
+Reinforced Steering Rack	Shipments, level 3 district	$270,000
+Spacious Trunk Bags	Shipments, level 3 district	$270,000
